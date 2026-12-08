@@ -1,3 +1,5 @@
+## [1.24.90](https://github.com/newhighsco/jarvenis.com/compare/v1.24.89...v1.24.90) (2026-12-08)
+
 ## [1.24.89](https://github.com/newhighsco/jarvenis.com/compare/v1.24.88...v1.24.89) (2026-12-07)
 
 ## [1.24.80](https://github.com/newhighsco/jarvenis.com/compare/v1.24.79...v1.24.80) (2026-11-14)
