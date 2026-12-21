@@ -38,8 +38,7 @@
   },
   "dependencies": {
     "@newhighsco/chipset": "7.5.8",
-    "@newhighsco/next-plugin-svgr": "3.0.176",
-    "@newhighsco/press-start": "2.9.12",
+    "@newhighsco/press-start": "2.11.0",
     "concurrently": "10.1.0",
     "marked": "18.4.2",
     "next": "16.5.3",
