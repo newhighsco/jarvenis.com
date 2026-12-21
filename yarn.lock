@@ -3026,7 +3026,7 @@ __metadata:
     "@newhighsco/eslint-config": "npm:7.1.90"
     "@newhighsco/lint-staged-config": "npm:1.1.4"
     "@newhighsco/postcss-config": "npm:4.0.104"
-    "@newhighsco/press-start": "npm:2.11.0"
+    "@newhighsco/press-start": "npm:2.11.1"
     "@newhighsco/prettier-config": "npm:2.3.21"
     "@newhighsco/release-config": "npm:1.5.16"
     "@newhighsco/stylelint-config": "npm:5.0.3"
@@ -3038,7 +3038,6 @@ __metadata:
     lint-staged: "npm:17.7.1"
     marked: "npm:18.4.2"
     next: "npm:16.5.3"
-    next-compose-plugins: "npm:2.2.1"
     next-mdx-frontmatter: "npm:0.0.4"
     next-mdx-remote: "npm:6.0.0"
     next-rss: "npm:1.0.1"
@@ -3095,9 +3094,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@newhighsco/press-start@npm:2.11.0":
-  version: 2.11.0
-  resolution: "@newhighsco/press-start@npm:2.11.0"
+"@newhighsco/press-start@npm:2.11.1":
+  version: 2.11.1
+  resolution: "@newhighsco/press-start@npm:2.11.1"
   dependencies:
     "@newhighsco/chipset": "npm:7.5.8"
     "@newhighsco/next-plugin-svgr": "npm:3.0.176"
@@ -3105,7 +3104,7 @@ __metadata:
     next-seo: "npm:6.8.0"
   peerDependencies:
     next: ^16
-  checksum: 10c0/02136fdc40d9c63fce1147fdd2729278e76b0685a70c48cb5ea0bebe59d219aec2cb560d31137c81b0079e2d0e1401f83ebe1a690aae8e0d9ed85ac97c9d8b66
+  checksum: 10c0/66573bbf6f7306cf70a76da060e14b59e4ae2a6724e478697d8dc6acbb94aa019336fdb4aae5fe8cddc582c83e86df18da1bb1443a40b34fea36278b7681d0b7
   languageName: node
   linkType: hard
 

@@ -1,6 +1,5 @@
-import { base, plugins } from '@newhighsco/press-start/config'
+import { base, compose } from '@newhighsco/press-start/config'
 import { NextConfig } from 'next'
-import { withPlugins } from 'next-compose-plugins'
 import withMdx from 'next-mdx-frontmatter'
 import sourcebit from 'sourcebit'
 import sourcebitConfig from './sourcebit.config'
@@ -18,7 +17,4 @@ const nextConfig: NextConfig = {
   }
 }
 
-export default withPlugins(
-  plugins,
-  withMdx({ extension: /\.mdx?$/ })(nextConfig)
-)
+export default compose(withMdx({ extension: /\.mdx?$/ })(nextConfig))
