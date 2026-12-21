@@ -77,7 +77,8 @@ module.exports.bootstrap = async ({
   getPluginContext,
   options,
   log,
-  setPluginContext
+  setPluginContext,
+  ...rest
 }) => {
   const urlJoin = (await import('url-join')).default
   const { permaLink, currency, pageLimit, watch } = options
@@ -104,7 +105,7 @@ module.exports.bootstrap = async ({
 
           return JSON.parse(body)
         })
-        .catch(error => console.error(error, body))
+        .catch(error => log([error, body].join(':'), 'warn'))
 
       if (products) {
         accumulator = accumulator.concat(products)

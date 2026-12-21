@@ -76,7 +76,7 @@ module.exports.bootstrap = async ({
 
           return feed.entry
         })
-        .catch(error => console.error(error, body))
+        .catch(error => log([error, body].join(':'), 'warn'))
 
       setPluginContext({
         assets: entries.map(({ 'yt:videoId': id }) => ({
