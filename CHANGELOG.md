@@ -1,3 +1,9 @@
+## [1.24.101](https://github.com/newhighsco/jarvenis.com/compare/v1.24.100...v1.24.101) (2026-12-21)
+
+### Bug Fixes
+
+* **deps:** update dependency @newhighsco/press-start to v2.11.1 ([#3787](https://github.com/newhighsco/jarvenis.com/issues/3787)) ([5e4f952](https://github.com/newhighsco/jarvenis.com/commit/5e4f952e5a04cd9fdb0911f1f47a8be33903d71d))
+
 ## [1.24.100](https://github.com/newhighsco/jarvenis.com/compare/v1.24.99...v1.24.100) (2026-12-21)
 
 ### Bug Fixes
