@@ -40,7 +40,7 @@
     "@newhighsco/chipset": "7.5.8",
     "@newhighsco/press-start": "2.11.1",
     "concurrently": "10.1.0",
-    "marked": "18.4.2",
+    "marked": "18.4.4",
     "next": "16.5.3",
     "next-mdx-frontmatter": "0.0.4",
     "next-mdx-remote": "6.0.0",
