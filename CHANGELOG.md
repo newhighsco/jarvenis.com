@@ -1,3 +1,9 @@
+## [1.24.103](https://github.com/newhighsco/jarvenis.com/compare/v1.24.102...v1.24.103) (2026-12-22)
+
+### Bug Fixes
+
+* **deps:** update dependency sass to v2.3.0 ([#3789](https://github.com/newhighsco/jarvenis.com/issues/3789)) ([851bb93](https://github.com/newhighsco/jarvenis.com/commit/851bb936404ac596a60ffdf60ecd03c7aec43745))
+
 ## [1.24.102](https://github.com/newhighsco/jarvenis.com/compare/v1.24.101...v1.24.102) (2026-12-22)
 
 ### Bug Fixes
