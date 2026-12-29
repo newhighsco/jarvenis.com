@@ -1,3 +1,9 @@
+## [1.24.104](https://github.com/newhighsco/jarvenis.com/compare/v1.24.103...v1.24.104) (2026-12-29)
+
+### Bug Fixes
+
+* **deps:** update dependency marked to v18.4.5 ([#3792](https://github.com/newhighsco/jarvenis.com/issues/3792)) ([c62dbec](https://github.com/newhighsco/jarvenis.com/commit/c62dbec092a284586b8fd9e5261c2ced079ae66c))
+
 ## [1.24.103](https://github.com/newhighsco/jarvenis.com/compare/v1.24.102...v1.24.103) (2026-12-22)
 
 ### Bug Fixes
